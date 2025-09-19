@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Federant&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Federant", serif;
+    font-weight: 400;
+    font-style: normal;
+    box-sizing: border-box;
+    color: rgb(255, 255, 255);
+    background-color: #535353;
+    text-align: center;
+}
+
+.principal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(219, 219, 219);
+}
+
+
+.caixamaior{
+    width: 95%;
+    max-width: 720px;
+    padding: 0,5rem;
+    border-radius: 1rem;
+} 
+
+.titulo{
+    text-transform: uppercase;
+    opacity: 0.8;
+    margin-bottom: 2rem;
+    border-radius: 1rem;
+    background-color: blueviolet
+}
+
+.input-cidade{
+   /* border: none;
+    outline: none;*/
+    padding: 10px;
+    border-radius: 24px;
+    font-size: 2rem;
+    background-color: lavender;
+    width: calc(100% - 100px);
+}
+
+.pesquisar{
+    padding: 1rem;
+    border-radius: 2rem;
+
+}
+.botao {
+
+    color: rgb(255, 255, 255);
+    background-color: blueviolet;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 60px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.butao:hover
+{
+    background-color: rgb(172, 22, 139);
+    color: white;
+
+}
+
+.menor{
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    align-items: center;
+}
+
+.cidade{
+    font-size: 30px;
+}
+
+.tempo{
+    font-size: 28px;
+    margin-top: 20px;
+}
+
+.descricao{
+    font-size: 28px;
+    margin-left: 5px; 
+    text-transform: capitalize;
+}
+
+.umidade{
+    font-size: 28px;
+    margin-left: 5px;
+    margin-bottom: 2rem;
+}
+
+.img{
+    width: 40px;
+}
